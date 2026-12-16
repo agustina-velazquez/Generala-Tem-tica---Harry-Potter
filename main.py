@@ -17,7 +17,7 @@ mixer.music.play(-1)
 sonido_dados = mixer.Sound("./recursos/sonidos/lanzar dados.mp3")
 sonido_dados.set_volume(0.6)
 
-pantalla = pygame.display.set_mode((ANCHO, ALTO), pygame.RESIZABLE)
+pantalla = pygame.display.set_mode((ANCHO, ALTO))
 pygame.display.set_caption("Hogwarts - La Generala Mágica")
 
 icono = pygame.image.load("./recursos/imagenes/icono.jpg")

@@ -1,11 +1,26 @@
 import json
 
-def cargar_nivel(ruta):
+def cargar_nivel(ruta:str) -> dict:
+    """Carga los datos de configuracion del nivel desde un archivo JSON
+
+    Args:
+        ruta (str): Ruta al archivo JSON que contiene la configuracion del nivel
+
+    Returns:
+        _type_: Diccionario con el nombre del nivel, simbolos, categorias y puntajes
+    """
     with open(ruta, "r", encoding="utf-8") as archivo:
         return json.load(archivo)
 
 
 def guardar_puntaje(ruta:str, nombre:str, puntos:int) ->None:
+    """Guarda el nombre y el puntaje obtenido por un jugador en el archivo CSV
+
+    Args:
+        ruta (str): Ruta al archivo CSV
+        nombre (str): Nombre del jugador
+        puntos (int): Puntaje total de la partida
+    """
 
     with open(ruta, "a", encoding="utf-8") as archivo:
 
@@ -14,6 +29,14 @@ def guardar_puntaje(ruta:str, nombre:str, puntos:int) ->None:
 
 
 def leer_puntaje(ruta: str) -> list:
+    """Lee los puntajes guardados del CSV
+
+    Args:
+        ruta (str): Ruta al archivo CSV
+
+    Returns:
+        list: Lista de tuplas con el formato (nombre, puntos)
+    """
     
     lista_jugadores = []
 
