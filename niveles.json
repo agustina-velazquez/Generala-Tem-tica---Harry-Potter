@@ -1,0 +1,29 @@
+{
+    "nombre": "Hogwarts",
+    "simbolos": [
+        "Harry",
+        "Hermione",
+        "Ron",
+        "Sirius",
+        "Remus",
+        "Peter"
+    ],
+    "categorias": {
+        "1": "Harry",
+        "2": "Hermione",
+        "3": "Ron",
+        "4": "Sirius",
+        "5": "Remus",
+        "6": "Peter",
+        "ESCALERA": "Escalera",
+        "FULL": "Full",
+        "POKER": "Póker",
+        "GENERALA": "Generala"
+    },
+    "puntajes": {
+        "ESCALERA": 20,
+        "FULL": 30,
+        "POKER": 40,
+        "GENERALA": 50
+    }
+}
